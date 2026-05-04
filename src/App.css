@@ -1,0 +1,224 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f1117;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+  color: #f8fafc;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 16px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+/* Matrix list */
+.matrix-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Card */
+.matrix-card {
+  background: #1e2030;
+  border: 1px solid #2d3148;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 200px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.matrix-label {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #818cf8;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.delete-btn:hover {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Scalar input */
+.scalar-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scalar-section label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.scalar-section input {
+  width: 80px;
+  padding: 5px 8px;
+  background: #0f1117;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Matrix bracket wrapper */
+.matrix-bracket-wrapper {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+}
+
+.bracket {
+  width: 8px;
+  border-top: 2px solid #818cf8;
+  border-bottom: 2px solid #818cf8;
+  flex-shrink: 0;
+}
+
+.bracket.left {
+  border-left: 2px solid #818cf8;
+  border-radius: 4px 0 0 4px;
+}
+
+.bracket.right {
+  border-right: 2px solid #818cf8;
+  border-radius: 0 4px 4px 0;
+}
+
+/* 2x2 grid */
+.matrix-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 6px 4px;
+}
+
+.matrix-grid input {
+  width: 64px;
+  padding: 6px 4px;
+  background: #0f1117;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.matrix-grid input:focus {
+  outline: none;
+  border-color: #818cf8;
+}
+
+/* Result */
+.result-section {
+  text-align: center;
+  width: 100%;
+}
+
+.result-grid {
+  gap: 10px;
+  padding: 10px 8px;
+}
+
+.result-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 40px;
+  background: #0f1117;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #a5f3fc;
+  font-variant-numeric: tabular-nums;
+}
+
+.result-section .matrix-bracket-wrapper {
+  display: inline-flex;
+}
+
+.result-section .bracket {
+  border-color: #22d3ee;
+}
+
+/* Add button */
+.add-btn {
+  background: #1e2030;
+  border: 1px dashed #374151;
+  color: #94a3b8;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.add-btn:hover {
+  border-color: #818cf8;
+  color: #818cf8;
+  background: rgba(129, 140, 248, 0.05);
+}
